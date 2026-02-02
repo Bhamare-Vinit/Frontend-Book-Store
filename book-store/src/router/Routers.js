@@ -8,6 +8,7 @@ import MyCart from "../Details_page/MyCart";
 import Checkout from "../Details_page/Checkout";
 import Wishlist from "../Details_page/Wishlist";
 import OrderedList from "../Details_page/OrderedList";
+import Discount from "../Details_page/Discount";
 
 const AppRoutes = createBrowserRouter([
   //   {
@@ -45,6 +46,10 @@ const AppRoutes = createBrowserRouter([
       {
         path: "/home/orderedItems",
         element: <OrderedList />,
+      },
+      {
+        path: "/home/discount",
+        element: <Discount />,
       },
       //   {
       //     path: "archive",
