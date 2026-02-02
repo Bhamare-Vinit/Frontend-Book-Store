@@ -163,6 +163,7 @@ export default function NavBar() {
       <MenuItem onClick={handleMenuClose}>Profile</MenuItem>
       <MenuItem onClick={handleCloseOrdered}>Ordered Items</MenuItem>
       <MenuItem onClick={handleCloseWishlist}>Wishlist</MenuItem>
+      <MenuItem onClick={() => navigate("/home/discount")}>Discount</MenuItem>
     </Menu>
   );
 
